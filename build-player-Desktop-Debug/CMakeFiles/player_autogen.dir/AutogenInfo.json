@@ -1,0 +1,102 @@
+{
+	"BUILD_DIR" : "/home/naite/playerQT /build-player-Desktop-Debug/player_autogen",
+	"CMAKE_BINARY_DIR" : "/home/naite/playerQT /build-player-Desktop-Debug",
+	"CMAKE_CURRENT_BINARY_DIR" : "/home/naite/playerQT /build-player-Desktop-Debug",
+	"CMAKE_CURRENT_SOURCE_DIR" : "/home/naite/playerQT /player",
+	"CMAKE_EXECUTABLE" : "/usr/bin/cmake",
+	"CMAKE_SOURCE_DIR" : "/home/naite/playerQT /player",
+	"HEADERS" : 
+	[
+		[
+			"/home/naite/playerQT /player/core/audiodecoder.h",
+			"MU",
+			"TAC5DWH4SE/moc_audiodecoder.cpp"
+		],
+		[
+			"/home/naite/playerQT /player/core/videodecoder.h",
+			"MU",
+			"TAC5DWH4SE/moc_videodecoder.cpp"
+		],
+		[
+			"/home/naite/playerQT /player/demos/stream_demos.h",
+			"MU",
+			"U623B3S6VW/moc_stream_demos.cpp"
+		],
+		[
+			"/home/naite/playerQT /player/ui/mainwindow.h",
+			"MU",
+			"UYX5XTB5RZ/moc_mainwindow.cpp"
+		]
+	],
+	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
+	"INCLUDE_DIR" : "/home/naite/playerQT /build-player-Desktop-Debug/player_autogen/include",
+	"MOC_COMPILATION_FILE" : "/home/naite/playerQT /build-player-Desktop-Debug/player_autogen/mocs_compilation.cpp",
+	"MOC_DEFINITIONS" : 
+	[
+		"QT_CORE_LIB",
+		"QT_GUI_LIB",
+		"QT_MULTIMEDIA_LIB",
+		"QT_NETWORK_LIB",
+		"QT_WIDGETS_LIB"
+	],
+	"MOC_DEPEND_FILTERS" : 
+	[
+		[
+			"Q_PLUGIN_METADATA",
+			"[\n][ \t]*Q_PLUGIN_METADATA[ \t]*\\([^\\)]*FILE[ \t]*\"([^\"]+)\""
+		]
+	],
+	"MOC_INCLUDES" : 
+	[
+		"/home/naite/playerQT /build-player-Desktop-Debug",
+		"/home/naite/playerQT /player",
+		"/usr/include/x86_64-linux-gnu/qt5",
+		"/usr/include/x86_64-linux-gnu/qt5/QtWidgets",
+		"/usr/include/x86_64-linux-gnu/qt5/QtGui",
+		"/usr/include/x86_64-linux-gnu/qt5/QtCore",
+		"/usr/lib/x86_64-linux-gnu/qt5/mkspecs/linux-g++",
+		"/usr/include/x86_64-linux-gnu/qt5/QtMultimedia",
+		"/usr/include/x86_64-linux-gnu/qt5/QtNetwork",
+		"/usr/include/x86_64-linux-gnu",
+		"/usr/include/c++/9",
+		"/usr/include/x86_64-linux-gnu/c++/9",
+		"/usr/include/c++/9/backward",
+		"/usr/lib/gcc/x86_64-linux-gnu/9/include",
+		"/usr/local/include",
+		"/usr/include"
+	],
+	"MOC_MACRO_NAMES" : [ "Q_OBJECT", "Q_GADGET", "Q_NAMESPACE" ],
+	"MOC_OPTIONS" : [],
+	"MOC_PATH_PREFIX" : true,
+	"MOC_PREDEFS_CMD" : 
+	[
+		"/usr/bin/g++",
+		"-dM",
+		"-E",
+		"-c",
+		"/usr/share/cmake-3.16/Modules/CMakeCXXCompilerABI.cpp"
+	],
+	"MOC_PREDEFS_FILE" : "/home/naite/playerQT /build-player-Desktop-Debug/player_autogen/moc_predefs.h",
+	"MOC_RELAXED_MODE" : false,
+	"MOC_SKIP" : [],
+	"MULTI_CONFIG" : false,
+	"PARALLEL" : 2,
+	"PARSE_CACHE_FILE" : "/home/naite/playerQT /build-player-Desktop-Debug/CMakeFiles/player_autogen.dir/ParseCache.txt",
+	"QT_MOC_EXECUTABLE" : "/usr/lib/qt5/bin/moc",
+	"QT_UIC_EXECUTABLE" : "/usr/lib/qt5/bin/uic",
+	"QT_VERSION_MAJOR" : 5,
+	"SETTINGS_FILE" : "/home/naite/playerQT /build-player-Desktop-Debug/CMakeFiles/player_autogen.dir/AutogenUsed.txt",
+	"SOURCES" : 
+	[
+		[ "/home/naite/playerQT /player/core/audiodecoder.cpp", "MU" ],
+		[ "/home/naite/playerQT /player/core/videodecoder.cpp", "MU" ],
+		[ "/home/naite/playerQT /player/demos/stream_demos.cpp", "MU" ],
+		[ "/home/naite/playerQT /player/main.cpp", "MU" ],
+		[ "/home/naite/playerQT /player/ui/mainwindow.cpp", "MU" ]
+	],
+	"UIC_OPTIONS" : [],
+	"UIC_SEARCH_PATHS" : [],
+	"UIC_SKIP" : [],
+	"UIC_UI_FILES" : [],
+	"VERBOSITY" : 0
+}

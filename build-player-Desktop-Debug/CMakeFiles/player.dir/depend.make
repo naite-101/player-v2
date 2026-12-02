@@ -521,6 +521,7 @@ CMakeFiles/player.dir/ui/mainwindow.cpp.o: /home/naite/playerQT\ /player/ui/main
 CMakeFiles/player.dir/ui/mainwindow.cpp.o: /home/naite/playerQT\ /player/ui/mainwindow.h
 CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtCore/QByteArray
 CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtCore/QDebug
+CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtCore/QEvent
 CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtCore/QIODevice
 CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtCore/QObject
 CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtCore/QString
@@ -605,6 +606,7 @@ CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtC
 CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtCore/qvector.h
 CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtCore/qversiontagging.h
 CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtGui/QImage
+CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtGui/QKeyEvent
 CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtGui/QPixmap
 CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtGui/qbrush.h
 CMakeFiles/player.dir/ui/mainwindow.cpp.o: /usr/include/x86_64-linux-gnu/qt5/QtGui/qcolor.h

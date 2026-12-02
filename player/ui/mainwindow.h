@@ -10,6 +10,10 @@
 #include <QIODevice>
 #include <QImage>
 
+class QObject;       // 事件的接收人（谁收到了这次点击）
+class QEvent;        // 事件本身（一次点击/一次按键就是一个"信封"）
+class QResizeEvent;  // 窗口大小变化事件（窗口被拉大缩小时的信封）
+
 
 QT_BEGIN_NAMESPACE
 namespace Ui { class MainWindow; }
@@ -37,16 +41,35 @@ private slots:
 
     void onAudioTimerTimeout();             // 音频定时器每次触发时执行
 
+    void toggleFullScreen();  // 双击视频区时调用：在"全屏"和"正常"之间切换
+
+    void onVolumeChanged(int value);
+
+
+
+
+
 private:
     Ui::MainWindow *ui;
     QTimer *playTimer_;
     QAudioOutput *audioOutput_ = nullptr;   // 声卡出口
     QIODevice *audioDevice_ = nullptr;      // 往声卡写数据的管道
     QTimer *audioTimer_ = nullptr;          // 定时往声卡送数据
-    // 同步用：暂时攒着、还没轮到显示的那一帧
+
     QImage pendingImage_;
-    // 这一帧的时间戳(秒)；-1 表示当前没有攒帧
+
     double pendingPts_ = -1.0;
+
+    void showFrame(const QImage& img);
+
+    bool eventFilter(QObject *obj, QEvent *event) override;
+    void resizeEvent(QResizeEvent *event) override;
+
+    QImage currentFrame_;
+
+    qreal currentVolume_ = 1.0;
+
+
 
 
 };

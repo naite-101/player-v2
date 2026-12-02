@@ -31,6 +31,7 @@ public:
     QHBoxLayout *horizontalLayout_2;
     QLabel *videoLabel;
     QSlider *horizontalSlider;
+    QSlider *volumeSlider;
     QHBoxLayout *horizontalLayout;
     QPushButton *openButton;
     QPushButton *playButton;
@@ -63,6 +64,14 @@ public:
         horizontalSlider->setOrientation(Qt::Horizontal);
 
         verticalLayout_3->addWidget(horizontalSlider);
+
+        volumeSlider = new QSlider(centralwidget);
+        volumeSlider->setObjectName(QString::fromUtf8("volumeSlider"));
+        volumeSlider->setMaximum(100);
+        volumeSlider->setValue(50);
+        volumeSlider->setOrientation(Qt::Horizontal);
+
+        verticalLayout_3->addWidget(volumeSlider);
 
         horizontalLayout = new QHBoxLayout();
         horizontalLayout->setObjectName(QString::fromUtf8("horizontalLayout"));

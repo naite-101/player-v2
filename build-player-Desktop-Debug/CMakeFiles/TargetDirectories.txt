@@ -1,4 +1,0 @@
-/home/naite/playerQT /build-player-Desktop-Debug/CMakeFiles/rebuild_cache.dir
-/home/naite/playerQT /build-player-Desktop-Debug/CMakeFiles/edit_cache.dir
-/home/naite/playerQT /build-player-Desktop-Debug/CMakeFiles/player.dir
-/home/naite/playerQT /build-player-Desktop-Debug/CMakeFiles/player_autogen.dir
